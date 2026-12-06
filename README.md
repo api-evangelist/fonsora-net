@@ -66,15 +66,37 @@
 
 Fonsora provides a free, keyless dataset search API that enables AI agents and developers to discover and retrieve datasets. The catalog lists available data editions with identifiers, names, and URLs, and offers machine‑readable JSON access as well as human‑friendly browsing. Users can obtain dataset metadata, download files, and cite sources using provided BibTeX, RIS, or CSL citations. The service includes activity statistics, clear licensing information, and contact details for dataset queries.
 
-**Areas:** Company · Data · Catalog · AI · Datasets
+**Areas:** Company · Data · Catalog · Artificial Intelligence · Datasets
 
 ## Fonsora on APIs.io
 
 Everything profiled for Fonsora is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fonsora-net/](https://apis.io/providers/fonsora-net/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Fonsora Data API](https://apis.io/apis/fonsora-net/fonsora-net-data-api/) — The Data API from Fonsora, for data.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Fonsora Agentic Access](https://apis.io/agentic-access/fonsora-net/fonsora-net-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Fonsora Net Context](https://apis.io/jsonld/fonsora-net/fonsora-net-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Fonsora API Rules](https://apis.io/rules/fonsora-net/fonsora-net-rules/)
 
 #### Security (1)
 
@@ -89,11 +111,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://fonsora.net)
 - [Documentation](https://fonsora.net/data/catalog.json)
 - [Getting started](https://fonsora.net/data/historical-sector-studies/cve-numbering-authority-onboarding/)
+- [API reference](https://fonsora.net/openapi.json)
 - [Sign up](https://fonsora.net/data/western-road-transport/registered-vehicle-fleet/)
 
 ## API Evangelist rating
 
-**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-11-30
+**Kin Score 9.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|

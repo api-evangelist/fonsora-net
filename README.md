@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fonsora provides a free, keyless dataset search API that enables AI agents and developers to discover and retrieve datasets. The catalog lists available data editions with identifiers, names, and URLs, and offers machine‑readable JSON access as well as human‑friendly browsing. Users can obtain dataset metadata, download files, and cite sources using provided BibTeX, RIS, or CSL citations. The service includes activity statistics, clear licensing information, and contact details for dataset queries.
+Fonsora offers a free, keyless dataset search API that lets AI agents, developers, and researchers discover and retrieve public datasets without needing an API key. The catalog provides machine‑readable JSON listings of dataset editions, including identifiers, names, URLs, row counts, and citation metadata in BibTeX, RIS, and CSL formats. Users can browse the catalog, obtain metadata, and download CSV or Parquet files directly, while clear licensing information and contact details are provided for each dataset. The service is openly documented with an OpenAPI description and a human‑friendly web interface.
 
 **Areas:** Company · Data · Catalog · Artificial Intelligence · Datasets
 
